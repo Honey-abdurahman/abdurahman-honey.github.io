@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="projects.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <title>Projects | Abdurahman Honey</title>
+</head>
+
+<body>
+
+    <header class="navbar" id="top">
+        <a class="name-title" href="#home">Abdurahman Honey</a>
+        <nav aria-label="Main">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="resume-col" id="projects" aria-labelledby="proj-title">
+            <h2 class="section-title" id="proj-title">Projects</h2>
+
+            <!-- Filters: tag chips (data-filter) + text search -->
+            <div class="filters" role="group" aria-label="Filter projects by tag">
+                <button type="button" class="chip is-active" data-filter="all">All</button>
+                <button type="button" class="chip" data-filter="web">Web</button>
+                <button type="button" class="chip" data-filter="mobile">Mobile</button>
+                <button type="button" class="chip" data-filter="cloud">Cloud</button>
+                <button type="button" class="chip" data-filter="art">Art</button>
+
+                <input type="text" id="search-field" placeholder="Search projects">
+            </div>
+        </section>
+
+        <section class="resume-col">
+            <!-- Cards are created by projects.js -->
+            <ul class="project-list" id="projectList"></ul>
+            <p class="empty-note" id="no-projects" hidden>No projects match this filter yet.</p>
+        </section>
+    </main>
+
+    <!-- Details dialog, filled in by projects.js -->
+    <dialog id="projectDialog" aria-labelledby="projectTitle">
+        <h3 id="projectTitle"></h3>
+        <p id="projectYear"></p>
+        <p id="projectDescription"></p>
+        <p id="projectTech"></p>
+        <button type="button" id="closeDialog">Close</button>
+    </dialog>
+
+    <script src="js/projects.js"></script>
+</body>
+
+</html>

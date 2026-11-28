@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="resume.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <title>Resume</title>
+</head>
+
+<body>
+
+    <header class="navbar" id="top">
+        <a class="name-title" href="#home">Abdurahman Honey</a>
+        <nav aria-label="Main">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="resume-grid">
+
+        <!-- Work experience -->
+        <section class="resume-col" id="work" aria-labelledby="work-title">
+            <div class="title-row">
+                <h2 class="section-title" id="work-title">Work Experience</h2>
+                <button type="button" class="ghost-btn" id="toggle-all" aria-pressed="false">Expand all</button>
+            </div>
+
+            <ol class="timeline">
+                <li class="timeline-item">
+                    <details>
+                        <summary>
+                            <span class="timeline-title">Student Learning Support</span>
+                            <span class="timeline-meta">Truly Alive Foundation · June 2025 – August 2026</span>
+                        </summary>
+                        <ul>
+                            <li>Coordinated STEM instruction Programs</li>
+                            <li>IT support and </li>
+                        </ul>
+                    </details>
+                </li>
+
+                <li class="timeline-item">
+                    <details>
+                        <summary>
+                            <span class="timeline-title">Flutter Developer</span>
+                            <span class="timeline-meta">Aquawood · March 2023 – March 2024</span>
+                        </summary>
+                        <ul>
+                            <li>Built a cross platform Environmentally sustainalbe application</li>
+                            <li>Won first place at the 2023 Uganda Water and Enviornment Hackathon</li>
+                        </ul>
+                    </details>
+                </li>
+
+                <li class="timeline-item">
+                    <details>
+                        <summary>
+                            <span class="timeline-title">Intern Volunteer</span>
+                            <span class="timeline-meta">Interactive Software Engineering Lab (iSE Usask) · 2024 May –
+                                2024 July</span>
+                        </summary>
+                        <ul>
+                            <li>Worked alongside post graduate students on software code optimization research</li>
+                            <li>Worked with several software engineering tools</li>
+                        </ul>
+                    </details>
+                </li>
+            </ol>
+        </section>
+
+        
+        <div class="resume-col resume-col--stack">
+            <section id="education" aria-labelledby="edu-title">
+                <h2 class="section-title" id="edu-title">Education</h2>
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <details open>
+                            <summary>
+                                <span class="timeline-title">BSc in Computer Science</span>
+                                <span class="timeline-meta">University of Saskatchewan · 2020 – 2024</span>
+                            </summary>
+                            <p>Averaging a Grade Average of 85%</p>
+                        </details>
+                    </li>
+                    <li class="timeline-item">
+                        <details>
+                            <summary>
+                                <span class="timeline-title">High School Diploma</span>
+                                <span class="timeline-meta">Mengo Senior School · 2016 – 2020</span>
+                            </summary>
+                            <p>Strong Grades in Biology, Chemistry, Mathematics, ICT, and Communication Technology</p>
+                        </details>
+                    </li>
+                </ol>
+            </section>
+
+            <section id="references" aria-labelledby="ref-title">
+                <h2 class="section-title" id="ref-title">References</h2>
+                <ul class="references">
+                    <li class="reference">
+                        <div class="reference-avatar" aria-hidden="true">NN</div>
+                        <div>
+                            <h3 class="reference-name">Nure Nyonie</h3>
+                            <p class="reference-role">Operations Manager, Truly Alive Foundation</p>
+                            <p class="reference-contact">
+                                <button type="button" class="copy-btn"
+                                    data-copy="operations.manager@trulyalivefoundation.org">operations.manager@trulyalivefoundation.org</button><br>
+                                +1 306 241 6594
+                            </p>
+                        </div>
+                    </li>
+                    <li class="reference">
+                        <div class="reference-avatar" aria-hidden="true">ML</div>
+                        <div>
+                            <h3 class="reference-name">Majok Lual Magot</h3>
+                            <p class="reference-role">Teacher, Academics</p>
+                            <p class="reference-contact">
+                                <button type="button" class="copy-btn"
+                                    data-copy="ml.magot.belaire@gmail.com">ml.magot.belaire@gmail.com</button><br>
+                                +256 785 090 283
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Projects -->
+        <section class="resume-col" id="projects" aria-labelledby="proj-title">
+            <h2 class="section-title" id="proj-title">Projects</h2>
+
+            <div class="filters" role="group" aria-label="Filter projects by tag">
+                <button type="button" class="chip is-active" data-filter="all">All</button>
+                <button type="button" class="chip" data-filter="web">Web</button>
+                <button type="button" class="chip" data-filter="mobile">Mobile</button>
+                <button type="button" class="chip" data-filter="cloud">Cloud</button>
+            </div>
+
+            <ul class="project-list">
+                <li class="project" data-tags="web cloud">
+                    <button type="button" class="project-thumb" data-full="images/project1.png"
+                        data-caption="Project One">
+                        <img src="images/project1.png" alt="Project One screenshot" loading="lazy">
+                    </button>
+                    <div>
+                        <h3>Aquawood Uganda</h3>
+                        <p>Built a cross platform software application using flutter, firebase, googlemaps API, and other tools that has support local authorities to monitor vegetation conservation efforts in Uganda</p>
+                        <a class="project-link" href="projects.html#project-one" >View project</a>
+                    </div>
+                </li>
+
+                <li class="project" data-tags="mobile">
+                    <button type="button" class="project-thumb" data-full="images/project2.png"
+                        data-caption="Project Two">
+                        <img src="images/project2.png" alt="Project Two screenshot" loading="lazy">
+                    </button>
+                    <div>
+                        <h3>MoveAll </h3>
+                        <p>Built a cross platform software with my team using tools like flutter, python, fastAPI, PostgreSQL that allows moving households find labourers and truckers.</p>
+                        <a class="project-link" href="projects.html#project-two">View project</a>
+                    </div>
+                </li>
+            </ul>
+            <p class="empty-note" id="no-projects" hidden>No projects with this tag yet.</p>
+        </section>
+
+    </main>
+
+    <!-- Shared UI pieces driven by resume.js -->
+    <dialog class="lightbox" id="lightbox" aria-label="Project image">
+        <button type="button" class="lightbox-close" aria-label="Close image">✕</button>
+        <img src="" alt="">
+        <p class="lightbox-caption"></p>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <a class="to-top" id="to-top" href="#top" aria-label="Back to top" hidden>↑</a>
+    <script src="js/resume.js"></script>
+
+
+</body>
+
+</html>

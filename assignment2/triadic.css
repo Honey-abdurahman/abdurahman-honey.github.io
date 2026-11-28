@@ -1,0 +1,207 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #532369;
+    color: #695123;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 1rem 2rem;
+    background-color: #532369;
+}
+
+.nav-list {
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-list a {
+    color: #695123;
+    text-decoration: none;
+}
+
+.nav-list a:hover,
+.nav-list a:focus-visible {
+    color: #C1E8D5;
+}
+
+.nav-list a[aria-current="page"] {
+    color: #C1E8D5;
+}
+
+.name-title {
+    font-weight: 700;
+    color: #695123;
+    text-decoration: none;
+}
+
+
+.hero {
+    min-height: calc(100vh - 4.5rem);
+    display: flex;
+    align-items: center;
+    background-color: #53236962;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem;
+}
+
+.photo {
+    position: relative;
+    flex: 0 0 min(30%, 300px);
+}
+
+.photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: opacity 0.3s ease;
+}
+
+.photo .alt {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    opacity: 0;
+}
+
+@media (hover: hover) {
+    .photo:hover .base { opacity: 0; }
+    .photo:hover .alt  { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .photo img { transition: none; }
+}
+
+.intro p {
+    margin: 0 0 1rem;
+    font-size: clamp(1.1rem, 2.2vw, 1.8rem);
+}
+
+/* stack photo above text on phones */
+@media (max-width: 700px) {
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+    .photo {
+        flex-basis: auto;
+        width: min(60%, 240px);
+    }
+}
+
+/* Contact page */
+.contact {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+.contact h1 {
+    margin: 0 0 0.5rem;
+    font-weight: 700;
+}
+
+.contact-intro {
+    margin: 0 0 2rem;
+    opacity: 0.85;
+}
+
+.form-entry {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 2rem;
+    background-color: #53236962;
+    border-radius: 12px;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    flex: 1;
+}
+
+.field label {
+    font-size: 0.9rem;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    background: #2a1845;
+    color: #695123;
+    border: 1px solid #5b3a8c;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+.field input:focus,
+.field textarea:focus {
+    outline: 2px solid #695123;
+    outline-offset: 1px;
+}
+
+.form-entry button {
+    align-self: flex-start;
+    padding: 0.7rem 2rem;
+    background: #695123;
+    color: #532369;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.form-entry button:hover,
+.form-entry button:focus-visible {
+    background: #C1E8D5;
+}
+
+/* stack first/last name on small screens */
+@media (max-width: 500px) {
+    .form-row {
+        flex-direction: column;
+    }
+}
