@@ -1,0 +1,31 @@
+:root {
+  --r-bg:      var(--bg-color, #2f1849);
+  --r-surface: var(--nav-color, #52246b);
+  --r-text:    var(--text-color, #b9c97c);
+  --r-accent:  var(--accent-color, #b9c97c);
+  --r-muted:   color-mix(in srgb, var(--r-text) 70%, transparent);
+  --r-gap:     clamp(1.25rem, 3vw, 3rem);
+  --dot-1: #e63946; --dot-2: #2a9d4f; --dot-3: #2b6cb0; --dot-4: #f2b705;
+}
+.about-me{
+    margin: 10%;
+    color: var(--r-text);
+    line-height: 1.6;
+    margin-bottom: var(--r-gap);
+}
+.break-line{
+    width: 0.5%;
+    margin: 0.75rem 0 1.5rem;
+    border: none;
+    height: 3px;
+    background-color: var(--r-accent);
+}
+.about-text {
+  color: var(--r-text);
+  line-height: 1.6;
+  margin-bottom: var(--r-gap);
+}
+
+.about-box h2 {
+  color: var(--r-accent);
+}
