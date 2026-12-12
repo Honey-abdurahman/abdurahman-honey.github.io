@@ -213,3 +213,33 @@ body {
     }
 }
 
+.popup {
+  border: 2px solid var(--accent-color, #b9c97c);
+  border-radius: 12px;
+  background: var(--nav-color, #52246b);
+  color: var(--text-color, #b9c97c);
+  padding: 2rem;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+}
+
+.popup::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.popup h2 {
+  font-family: 'Orbitron', sans-serif;
+  margin-top: 0;
+}
+
+.popup button {
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+}
+
+#submit-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}

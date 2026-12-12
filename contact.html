@@ -31,7 +31,14 @@
             <h1>Get in Touch</h1>
             <p class="contact-intro">Have a project or an idea? Send me a message and I'll get back to you.</p>
 
-            <form class="form-entry" action="" method="post">
+            <form id="contact-form" class="form-entry" action="https://api.web3forms.com/submit" method="POST">
+                <!-- Web3Forms settings -->
+                <input type="hidden" name="access_key" value="a162ecce-53a2-4feb-8491-9536df865f01">
+                <input type="hidden" name="subject" value="New message from your portfolio site">
+                <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                <!-- Spam trap: hidden from people, bots fill it in -->
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
                 <div class="form-row">
                     <div class="field">
                         <label for="firstname">First Name</label>
@@ -58,10 +65,20 @@
                     <textarea id="description" name="description" rows="5" required></textarea>
                 </div>
 
-                <button type="submit">Submit</button>
+                <button type="submit" id="submit-btn">Submit</button>
             </form>
         </section>
     </main>
+
+    <!-- Popup message -->
+    <dialog id="form-popup" class="popup">
+        <h2 id="popup-title">Message sent!</h2>
+        <p id="popup-text">Thanks for reaching out. I'll get back to you soon.</p>
+        <button type="button" id="popup-close">Close</button>
+    </dialog>
+
+    <script src="js/contact.js"></script>
+
 </body>
 
 </html>
